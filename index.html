@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <title>A abrir ficha...</title>
+  <script>
+    (function () {
+      var rawId = window.location.search.substring(1) || window.location.hash.substring(1);
+      if (rawId && rawId.indexOf("id=") === 0) {
+        rawId = rawId.substring(3);
+      }
+      var destinoBase = "https://script.google.com/macros/s/AKfycbw5nFV1qwh8_LUM8WMk2iCVZI1iDYyw-UAGlQbWvG5Y8BEPbKi0oz7LLUkTO4om36DZZA/exec";
+      if (rawId) {
+        window.location.replace(destinoBase + "?id=" + encodeURIComponent(decodeURIComponent(rawId)));
+      }
+    })();
+  </script>
+</head>
+<body>A redirecionar...</body>
+</html>
